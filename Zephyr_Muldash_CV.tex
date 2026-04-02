@@ -1,0 +1,162 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{mathptmx} % Шрифт Times New Roman
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.5in}
+\addtolength{\textheight}{1.0in}
+\pagestyle{empty}
+
+\newcommand{\resumeSection}[1]{
+  \vspace{10pt}
+  \noindent\underline{\textbf{#1}}\vspace{4pt}
+}
+
+\begin{document}
+
+% --- HEADER ---
+\begin{center}
+    \textbf{Zephyr Muldash} \\ \vspace{4pt}
+    \textbf{Staff Software Engineer} \\ \vspace{2pt}
+    \small Kazakhstan, Karagandy $\cdot$ +7 706 608 2493 $\cdot$ \href{mailto:zephyr.muldash@gmail.com}{\underline{zephyr.muldash@gmail.com}} $\cdot$ \href{https://www.linkedin.com/in/zephyr-muldash-11a072252/}{\underline{linkedin.com/in/zephyr-muldash-11a072252/}}
+\end{center}
+
+\vspace{-2pt}
+\hrule
+
+% --- SUMMARY ---
+\resumeSection{SUMMARY}
+\\
+\small Product-oriented Staff Software Engineer with over 9 years of experience in fintech, transportation, education, and e-commerce. Designed and launched a B2B/B2C super-app (taxi + restaurant aggregator + delivery) based on a modular monolith. In a live LMS, redesigned key modules, significantly expanding functionality. Supported and modernized a mobile-first WMS for inventory accounting. Led teams of up to 6 people, accelerating development in a cross-functional team by more than 2x through the adoption of modern engineering practices.
+
+% --- PROFESSIONAL EXPERIENCE ---
+\resumeSection{PROFESSIONAL EXPERIENCE}
+
+\noindent
+\textbf{Backend Developer} \hfill \textbf{September 2025 - February 2026}\\
+MoneyCat (fintech, MFO), Remote
+\begin{itemize}[itemsep=-4pt, leftmargin=20pt, topsep=0pt]
+    \small
+    \item Support and refinement of the legacy frontend (PHP, Yii2) as part of a large fintech system with backend teams in Python and C\#.
+    \item Analyzed the causes of errors to prevent them in the future.
+\end{itemize}
+\vspace{12pt}
+
+\noindent
+\textbf{Backend Developer} \hfill \textbf{October 2024 - June 2025}\\
+Toolkeeper.io (SaaS, WMS), Remote\\
+\small \textbf{Exposure:} Expo Go, Docker, GitHub Actions, Crowdin.
+\begin{itemize}[itemsep=-4pt, leftmargin=20pt, topsep=0pt]
+    \small
+    \item Solo developer. Legacy project without documentation, fixed $\sim$100 bugs.
+    \item Implemented documentation in Swagger (over 50 points) for the mobile team.
+    \item Implemented localization.
+\end{itemize}
+\vspace{12pt}
+
+\noindent
+\textbf{Middle Backend Developer} \hfill \textbf{May 2023 - September 2024}\\
+Flip.kz (e-commerce), Karaganda
+
+\begin{itemize}[itemsep=-4pt, leftmargin=20pt, topsep=0pt]
+    \small
+    \item Maintained and improved the admin panel of the online store (150+ sections) legacy eliminating bugs.
+    \item Implemented the signing of documents through Egov QR with integration into the state mobile application.
+    \item Supported the partner's office, increasing its stability and convenience.
+\end{itemize}
+\vspace{12pt}
+
+\noindent
+\textbf{Backend Developer (Team Lead)} \hfill \textbf{October 2020 - May 2023}\\
+Orleu (EdTech, public sector), Karaganda\\
+\small Brought the Electronic College project from 25\% to 95\% readiness. Worked with legacy code and database after 4 previous teams, with no documentation.
+\begin{itemize}[itemsep=-4pt, leftmargin=20pt, topsep=0pt]
+    \small
+    \item Rewrote key modules: electronic journal, timetable, curricula, admissions committee --- implemented React and GraphQL to stabilise logic and increase interactivity.
+    \item Created an interactive API map in Figma with copyable code and search, speeding up frontend development by 3x and backend development by 4x.
+    \item Led a cross‑functional team of 6+ (junior to senior), conducted code reviews, selected technical solutions, and resolved critical support tickets.
+    \item Standardised the technology stack, eliminated logic bugs, and ensured stable production operation.
+\end{itemize}
+\vspace{12pt}
+
+\noindent
+\textbf{Lead Backend Developer (Team Lead)} \hfill \textbf{September 2019 - October 2020}\\
+InQarSoft (startup), Karagandy\\
+\small Developed a B2B/B2C super-app for the Kazakhstan market from scratch; scaled from sole backend developer to leader of a cross-functional team (5+ members).
+\begin{itemize}[itemsep=-2pt, leftmargin=20pt, topsep=0pt]
+    \small
+    \item Designed a modular monolith with a versioned REST API (v1–v3) and a custom WebSocket server for multi-device state synchronization.
+    \item Engineered a complex order lifecycle (13 statuses) with two-channel event delivery and a fintech block (internal balances, commissions, hybrid shifts).
+    \item Integrated third-party services: Wooppay, SMSC.kz, and Telegram Bot API.
+\end{itemize}
+\vspace{12pt}
+
+\noindent
+\textbf{Lead Backend Developer} \hfill \textbf{October 2018 - September 2019}\\
+Yuvert (IT, news portal, search engine)
+\begin{itemize}[itemsep=-4pt, leftmargin=20pt, topsep=0pt]
+    \small
+    \item Led a team (frontend developer and markup engineer) during the migration of the news portal from Laravel 5.7 to Next.js, improving SEO metrics.
+    \item Maintained and evolved the admin panel, optimizing functionality and content management usability.
+    \item Mastered React and implemented frontend solutions (React + jQuery) to enhance portal interactivity.
+\end{itemize}
+\vspace{12pt}
+
+\noindent
+\textbf{Junior Backend Developer} 
+\hfill 
+\textbf{August 2016 - June 2018}
+\\
+Wooppay (fintech, payment system), Karagandy
+\begin{itemize}[itemsep=-4pt, leftmargin=20pt, topsep=0pt]
+    \small
+    \item Optimized the marketer's dashboard: 30+ filters with state persistence and auto‑completion.
+    \item Developed an insurance aggregator Tekser.kz (Yii1 $\rightarrow$ Yii2) with a flexible admin panel for per‑partner discount and promotion settings.
+    \item Built a CRM with a full application lifecycle (7 stages, 4 types of user cabinets).
+    \item Led a middle developer, delegating tasks and coordinating development efforts.
+\end{itemize}
+
+% --- EDUCATION ---
+\resumeSection{EDUCATION}
+\\
+\noindent \small \textbf{Bachelor of Computer Science}, Karaganda State Technical University, Kazakhstan, \hfill 2011 -- 2015
+
+% --- LANGUAGES ---
+\resumeSection{LANGUAGES}
+\\
+\noindent \small Russian: Native, English: pre-intermediate.
+
+% --- SKILLS ---
+\resumeSection{SKILLS}
+\\
+\noindent \small \textbf{Tech Stack:} PHP (Yii2, Laravel), JS/TS/Node.js (React, Expo Go, Next.js), PostgreSQL, MySQL, MongoDB, Redis, GraphQL, WS.
+\\
+\textbf{Architecture \& Practices:} First Principles Thinking, Systematic Approach, System Design, Modular Monolith, DDD, TDD, SOLID, DRY, KISS, YAGNI.
+\\
+\textbf{Tools \& Methodologies:} Git, Git Flow, Linux, Agile (Scrum, Kanban).
+
+
+
+
+% --- OPEN SOURCE ---
+\resumeSection{OPEN SOURCE}
+\\
+\noindent \textbf{mRPC} -- \small Data-driven, declarative RPC protocol. Single endpoint, self‑documenting API, WS, SDK (JS, Python, PHP). 
+\\
+\href{https://github.com/zephyr-m/organic-desing-system}
+{\underline{github.com/zephyr-m/organic-design-system}}
+\\
+
+\noindent 
+\textbf{Organic Design System} -- \small CSS framework with organic aesthetics.
+\\
+\href{https://github.com/zephyr-m/organic-desing-system}
+{\underline{github.com/zephyr-m/organic-design-system}}
+
+
+\end{document}
